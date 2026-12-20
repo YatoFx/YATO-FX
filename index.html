@@ -39,6 +39,7 @@
 </header>
 
 <main>
+    <!-- HERO SECTION -->
     <section class="hero">
         <div class="hero-content">
             <p class="welcome">WELCOME TO MY PORTFOLIO</p>
@@ -57,6 +58,11 @@
                    target="_blank"
                    rel="noopener"
                    class="secondary-btn">YouTube</a>
+
+                <a href="https://yatofx.github.io/YATO-AI/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="ai-hero-btn">✦ My AI</a>
             </div>
         </div>
 
@@ -66,6 +72,7 @@
         </div>
     </section>
 
+    <!-- ABOUT -->
     <section id="about" class="section">
         <div class="section-title">
             <p>WHO AM I?</p>
@@ -99,6 +106,7 @@
         </div>
     </section>
 
+    <!-- EDITS -->
     <section id="edits" class="section">
         <div class="section-title">
             <p>MY WORK</p>
@@ -107,11 +115,9 @@
         </div>
 
         <div class="edit-grid">
-
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit1.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 01</span>
@@ -122,7 +128,6 @@
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit2.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 02</span>
@@ -133,7 +138,6 @@
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit3.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 03</span>
@@ -144,7 +148,6 @@
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit4.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 04</span>
@@ -155,7 +158,6 @@
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit5.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 05</span>
@@ -166,7 +168,6 @@
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit6.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 06</span>
@@ -177,17 +178,16 @@
             <div class="edit-card">
                 <video controls playsinline preload="metadata">
                     <source src="edit7.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
                 </video>
                 <div class="edit-details">
                     <span>EDIT 07</span>
                     <h3>Sasuke</h3>
                 </div>
             </div>
-
         </div>
     </section>
 
+    <!-- SKILLS -->
     <section id="skills" class="section">
         <div class="section-title">
             <p>WHAT I DO</p>
@@ -211,28 +211,44 @@
         </div>
     </section>
 
-
+    <!-- MY AI -->
     <section id="my-ai" class="section my-ai-section">
         <div class="section-title">
             <p>BUILT BY YATO FX</p>
             <h2>My <span>AI</span></h2>
-            <p class="subtitle">Meet YATO AI — an AI experience created by YATO FX.</p>
+            <p class="subtitle">
+                Meet YATO AI — an AI experience created by YATO FX.
+            </p>
         </div>
 
         <div class="my-ai-card">
-            <div class="my-ai-orb" aria-hidden="true"><span>✦</span></div>
+            <div class="my-ai-orb" aria-hidden="true">
+                <span>✦</span>
+            </div>
+
             <div class="my-ai-content">
                 <span class="my-ai-tag">YATO AI • YOUR AI SPACE</span>
                 <h3>Think. Create. Explore.</h3>
-                <p>Discover YATO AI, my own AI project designed to help you explore ideas, ask questions and create something new.</p>
-                <a class="my-ai-btn" href="https://yatofx.github.io/YATO-AI/" target="_blank" rel="noopener noreferrer">
-                    <span>Explore YATO AI</span><span aria-hidden="true">↗</span>
+
+                <p>
+                    Discover YATO AI, my own AI project designed to help you
+                    explore ideas, ask questions and create something new.
+                </p>
+
+                <a class="my-ai-btn"
+                   href="https://yatofx.github.io/YATO-AI/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>Explore YATO AI</span>
+                    <span aria-hidden="true">↗</span>
                 </a>
             </div>
+
             <div class="my-ai-decoration" aria-hidden="true">AI</div>
         </div>
     </section>
 
+    <!-- GALLERY -->
     <section id="gallery" class="section">
         <div class="section-title">
             <p>MY CREATIVE WORLD</p>
@@ -266,6 +282,7 @@
         </div>
     </section>
 
+    <!-- YOUTUBE -->
     <section id="youtube" class="youtube-section">
         <div class="youtube-content">
             <p>WATCH MY CONTENT</p>
@@ -279,6 +296,7 @@
         </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="section contact-section">
         <div class="section-title">
             <p>LET'S CONNECT</p>
@@ -317,7 +335,8 @@
 
     menuBtn.addEventListener("click", () => {
         mobileMenu.classList.toggle("show");
-        menuBtn.textContent = mobileMenu.classList.contains("show") ? "✕" : "☰";
+        menuBtn.textContent =
+            mobileMenu.classList.contains("show") ? "✕" : "☰";
     });
 
     document.querySelectorAll(".mobile-menu a").forEach((link) => {
