@@ -617,3 +617,48 @@ footer > p {
         margin-top: 70px;
     }
 }
+
+
+/* ================= MY AI SECTION ================= */
+.my-ai-section { padding-top: 75px; }
+.my-ai-card {
+    position: relative; isolation: isolate; display: flex; align-items: center; gap: 42px;
+    min-height: 300px; padding: 48px; overflow: hidden;
+    border: 1px solid rgba(185, 140, 255, 0.27); border-radius: 24px;
+    background: radial-gradient(circle at 12% 50%, rgba(185, 140, 255, 0.19), transparent 34%),
+                linear-gradient(125deg, rgba(31, 21, 49, 0.96), rgba(13, 13, 22, 0.98));
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.24);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+.my-ai-card:hover { transform: translateY(-6px); border-color: rgba(185, 140, 255, 0.72); box-shadow: 0 0 24px rgba(185, 140, 255, 0.16), 0 24px 55px rgba(0, 0, 0, 0.3); }
+.my-ai-orb {
+    position: relative; z-index: 1; display: grid; place-items: center; flex: 0 0 150px;
+    width: 150px; height: 150px; border: 1px solid rgba(220, 200, 255, 0.42); border-radius: 38px;
+    background: linear-gradient(145deg, rgba(185, 140, 255, 0.24), rgba(104, 62, 170, 0.12));
+    box-shadow: inset 0 0 30px rgba(185, 140, 255, 0.12), 0 0 55px rgba(145, 83, 255, 0.2); transform: rotate(-7deg);
+}
+.my-ai-orb span { color: #e3d2ff; font-size: 76px; text-shadow: 0 0 28px rgba(185, 140, 255, 0.8); transform: rotate(7deg); }
+.my-ai-content { position: relative; z-index: 2; max-width: 610px; }
+.my-ai-tag { color: #c9aaff; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+.my-ai-content h3 { margin-top: 13px; font-family: "Space Grotesk", sans-serif; font-size: clamp(27px, 4vw, 40px); letter-spacing: -1px; }
+.my-ai-content p { max-width: 570px; margin-top: 13px; color: rgba(255, 255, 255, 0.66); font-size: 14px; line-height: 1.85; }
+.my-ai-btn {
+    display: inline-flex; align-items: center; gap: 18px; min-height: 49px; margin-top: 25px; padding: 0 21px;
+    border: 1px solid rgba(220, 200, 255, 0.45); border-radius: 12px; color: #160d26; background: #b98cff;
+    box-shadow: 0 10px 28px rgba(185, 140, 255, 0.2); font-size: 14px; font-weight: 700; text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+.my-ai-btn:hover { transform: translateY(-3px); background: #c9aaff; box-shadow: 0 14px 32px rgba(185, 140, 255, 0.32); }
+.my-ai-btn span:last-child { font-size: 19px; }
+.my-ai-decoration {
+    position: absolute; z-index: -1; right: 28px; bottom: -62px; color: rgba(185, 140, 255, 0.055);
+    font-family: "Space Grotesk", sans-serif; font-size: clamp(180px, 28vw, 330px); font-weight: 800;
+    line-height: 1; letter-spacing: -18px; pointer-events: none;
+}
+@media (max-width: 700px) {
+    .my-ai-section { padding-top: 55px; }
+    .my-ai-card { flex-direction: column; align-items: flex-start; gap: 28px; padding: 30px 25px; }
+    .my-ai-orb { flex-basis: auto; width: 105px; height: 105px; border-radius: 29px; }
+    .my-ai-orb span { font-size: 55px; }
+    .my-ai-decoration { right: 8px; bottom: -25px; font-size: 190px; }
+}
